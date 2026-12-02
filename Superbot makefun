@@ -1,2 +1,3 @@
 node -v
 npx -y makefun --help
+node -v
