@@ -11,5 +11,5 @@ Environnement Superbot pour participer aux campagnes Make.fun
   },
   "engines": {
     "node": ">=22.18.0"
-  }
-}
+  }node -v
+npx -y makefun login
